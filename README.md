@@ -1,0 +1,1 @@
+This Streamlit app displays sales data and allows filtering by category with a dynamic chart.
